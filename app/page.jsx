@@ -251,8 +251,8 @@ Retourne UNIQUEMENT ce JSON sans backticks :
           <h1
             style={{
               fontFamily: "var(--sans)",
-              fontWeight: 800,
-              fontSize: 24,
+              fontWeight: 900,
+              fontSize: 26,
               letterSpacing: "-0.02em",
             }}
           >
@@ -284,8 +284,8 @@ Retourne UNIQUEMENT ce JSON sans backticks :
                   color: "var(--accent)",
                   letterSpacing: "0.06em",
                   padding: "3px 7px",
-                  border: "1px solid rgba(182,255,95,.3)",
-                  borderRadius: 3,
+                  border: "2px solid rgba(255, 61, 139,.3)",
+                  borderRadius: 7,
                 }}
               >
                 ● BYOK
@@ -310,8 +310,8 @@ Retourne UNIQUEMENT ce JSON sans backticks :
               onClick={() => setSettingsOpen(true)}
               style={{
                 background: "none",
-                border: "1px solid var(--border)",
-                borderRadius: 4,
+                border: "2px solid var(--border)",
+                borderRadius: 8,
                 color: "var(--muted)",
                 padding: "4px 10px",
                 cursor: "pointer",
@@ -350,10 +350,11 @@ Retourne UNIQUEMENT ce JSON sans backticks :
         <details
           style={{
             background: "var(--surf)",
-            border: "1px solid var(--border)",
-            borderRadius: 8,
+            border: "2px solid var(--border)",
+            borderRadius: 14,
             marginBottom: 20,
             overflow: "hidden",
+            boxShadow: "var(--shadow-sm)",
           }}
         >
           <summary
@@ -398,7 +399,7 @@ Retourne UNIQUEMENT ce JSON sans backticks :
           style={{
             display: "flex",
             gap: 0,
-            borderBottom: "1px solid var(--border)",
+            borderBottom: "2px solid var(--border)",
             marginBottom: 28,
             overflowX: "auto",
           }}
@@ -441,14 +442,14 @@ Retourne UNIQUEMENT ce JSON sans backticks :
               gap: 10,
               marginBottom: 20,
               padding: "10px 14px",
-              borderRadius: 6,
+              borderRadius: 12,
               background:
                 msg.type === "ok"
                   ? "rgba(134,239,172,.08)"
                   : msg.type === "err"
                     ? "rgba(248,113,113,.08)"
                     : "var(--surf)",
-              border: `1px solid ${
+              border: `2px solid ${
                 msg.type === "ok"
                   ? "rgba(134,239,172,.2)"
                   : msg.type === "err"
@@ -485,7 +486,7 @@ Retourne UNIQUEMENT ce JSON sans backticks :
             <div
               style={{
                 background: "var(--surf)",
-                border: "1px solid var(--border)",
+                border: "2px solid var(--border)",
                 borderRadius: 10,
                 padding: 20,
                 display: "flex",
@@ -627,8 +628,8 @@ Retourne UNIQUEMENT ce JSON sans backticks :
               <div
                 style={{
                   background: "var(--surf)",
-                  border: "1px solid var(--border)",
-                  borderRadius: 8,
+                  border: "2px solid var(--border)",
+                  borderRadius: 14,
                   padding: "12px 16px",
                   display: "flex",
                   justifyContent: "space-between",
@@ -664,9 +665,9 @@ Retourne UNIQUEMENT ce JSON sans backticks :
 
             <div
               style={{
-                background: "rgba(182,255,95,.05)",
-                border: "1px solid rgba(182,255,95,.15)",
-                borderRadius: 8,
+                background: "rgba(255, 61, 139,.05)",
+                border: "2px solid rgba(255, 61, 139,.15)",
+                borderRadius: 14,
                 padding: "12px 16px",
                 display: "flex",
                 gap: 10,
@@ -715,12 +716,12 @@ Retourne UNIQUEMENT ce JSON sans backticks :
                       style={{
                         background:
                           chosen === t ? "var(--accent-dim)" : "var(--card)",
-                        border: `1px solid ${
+                        border: `2px solid ${
                           chosen === t
-                            ? "rgba(182,255,95,.35)"
+                            ? "rgba(255, 61, 139,.35)"
                             : "var(--border)"
                         }`,
-                        borderRadius: 8,
+                        borderRadius: 14,
                         padding: "14px 18px",
                         cursor: "pointer",
                         transition: "all .15s",
@@ -798,8 +799,8 @@ Retourne UNIQUEMENT ce JSON sans backticks :
               <div
                 style={{
                   background: "var(--surf)",
-                  border: "1px solid var(--border)",
-                  borderRadius: 8,
+                  border: "2px solid var(--border)",
+                  borderRadius: 14,
                   padding: "12px 16px",
                   display: "flex",
                   justifyContent: "space-between",
@@ -902,7 +903,7 @@ Retourne UNIQUEMENT ce JSON sans backticks :
           style={{
             marginTop: 64,
             paddingTop: 24,
-            borderTop: "1px solid var(--border)",
+            borderTop: "2px solid var(--border)",
             fontFamily: "var(--mono)",
             fontSize: 10,
             color: "var(--dim)",

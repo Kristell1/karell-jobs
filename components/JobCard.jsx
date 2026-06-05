@@ -19,12 +19,13 @@ export default function JobCard({ job, selected, onSelect, onCV, onEmail }) {
           : hovered
             ? "var(--card-hover)"
             : "var(--card)",
-        border: `1px solid ${selected ? "rgba(182,255,95,.3)" : "var(--border)"}`,
-        borderRadius: 8,
+        border: `2px solid ${selected ? "rgba(255, 61, 139,.3)" : "var(--border)"}`,
+        borderRadius: 14,
         padding: "16px 18px",
         cursor: "pointer",
         transition: "all .2s",
         position: "relative",
+        boxShadow: selected ? "var(--shadow)" : "var(--shadow-sm)",
       }}
     >
       {selected && (
@@ -169,7 +170,7 @@ export default function JobCard({ job, selected, onSelect, onCV, onEmail }) {
             gap: 8,
             marginTop: 14,
             paddingTop: 14,
-            borderTop: "1px solid var(--border)",
+            borderTop: "2px solid var(--border)",
             flexWrap: "wrap",
           }}
           onClick={(e) => e.stopPropagation()}

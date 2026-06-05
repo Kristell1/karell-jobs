@@ -65,7 +65,7 @@ export default function Settings({ open, onClose, userKey, setUserKey, rateInfo 
         className="fade-in"
         style={{
           background: "var(--surf)",
-          border: "1px solid var(--border)",
+          border: "2px solid var(--border)",
           borderRadius: 12,
           padding: 24,
           maxWidth: 480,
@@ -114,8 +114,8 @@ export default function Settings({ open, onClose, userKey, setUserKey, rateInfo 
               marginBottom: 20,
               padding: "12px 14px",
               background: "var(--card)",
-              border: "1px solid var(--border)",
-              borderRadius: 8,
+              border: "2px solid var(--border)",
+              borderRadius: 14,
             }}
           >
             <div
@@ -186,8 +186,8 @@ export default function Settings({ open, onClose, userKey, setUserKey, rateInfo 
                 placeholder="sk-ant-api03-..."
                 style={{
                   background: "var(--card)",
-                  border: "1px solid var(--border)",
-                  borderRadius: 6,
+                  border: "2px solid var(--border)",
+                  borderRadius: 12,
                   color: "var(--text)",
                   fontFamily: "var(--mono)",
                   fontSize: 12,
@@ -239,7 +239,7 @@ export default function Settings({ open, onClose, userKey, setUserKey, rateInfo 
             justifyContent: "flex-end",
             marginTop: 24,
             paddingTop: 16,
-            borderTop: "1px solid var(--border)",
+            borderTop: "2px solid var(--border)",
           }}
         >
           {userKey && (
