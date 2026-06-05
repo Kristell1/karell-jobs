@@ -78,8 +78,8 @@ export function ToggleChips({ label, options, values, onChange, note, allowCusto
                 fontWeight: 500,
                 padding: "6px 12px",
                 borderRadius: 20,
-                border: `1px solid ${
-                  active ? "rgba(182,255,95,.35)" : "var(--border)"
+                border: `2px solid ${
+                  active ? "rgba(255, 61, 139,.35)" : "var(--border)"
                 }`,
                 background: active ? "var(--accent-dim)" : "transparent",
                 color: active ? "var(--accent)" : "var(--muted)",
@@ -108,7 +108,7 @@ export function ToggleChips({ label, options, values, onChange, note, allowCusto
               placeholder="Ville…"
               style={{
                 background: "var(--card)",
-                border: "1px solid var(--border-light)",
+                border: "2px solid var(--border-light)",
                 borderRadius: 20,
                 padding: "5px 12px",
                 color: "var(--text)",
@@ -126,7 +126,7 @@ export function ToggleChips({ label, options, values, onChange, note, allowCusto
                 fontSize: 12,
                 padding: "6px 12px",
                 borderRadius: 20,
-                border: "1px dashed var(--border)",
+                border: "2px dashed var(--border)",
                 background: "transparent",
                 color: "var(--muted)",
                 cursor: "pointer",
@@ -151,10 +151,10 @@ export function Tag({ children, accent }) {
         letterSpacing: "0.06em",
         textTransform: "uppercase",
         padding: "2px 7px",
-        borderRadius: 3,
+        borderRadius: 7,
         background: accent ? "var(--accent-dim)" : "rgba(255,255,255,.05)",
         color: accent ? "var(--accent)" : "var(--muted)",
-        border: `1px solid ${accent ? "rgba(182,255,95,.25)" : "var(--border)"}`,
+        border: `2px solid ${accent ? "rgba(255, 61, 139,.25)" : "var(--border)"}`,
         whiteSpace: "nowrap",
       }}
     >
@@ -183,8 +183,8 @@ export function Input({ label, value, onChange, placeholder, options }) {
           onChange={(e) => onChange(e.target.value)}
           style={{
             background: "var(--card)",
-            border: "1px solid var(--border)",
-            borderRadius: 6,
+            border: "2px solid var(--border)",
+            borderRadius: 12,
             color: "var(--text)",
             fontFamily: "var(--mono)",
             fontSize: 13,
@@ -207,8 +207,8 @@ export function Input({ label, value, onChange, placeholder, options }) {
           placeholder={placeholder}
           style={{
             background: "var(--card)",
-            border: "1px solid var(--border)",
-            borderRadius: 6,
+            border: "2px solid var(--border)",
+            borderRadius: 12,
             color: "var(--text)",
             fontFamily: "var(--mono)",
             fontSize: 13,
@@ -291,8 +291,8 @@ export function TagInput({ label, values, onChange, placeholder, note }) {
       <div
         style={{
           background: "var(--card)",
-          border: "1px solid var(--border)",
-          borderRadius: 6,
+          border: "2px solid var(--border)",
+          borderRadius: 12,
           padding: "6px 8px",
           minHeight: 38,
           display: "flex",
@@ -313,10 +313,10 @@ export function TagInput({ label, values, onChange, placeholder, note }) {
               fontSize: 11,
               fontWeight: 500,
               padding: "3px 4px 3px 8px",
-              borderRadius: 3,
+              borderRadius: 7,
               background: "var(--accent-dim)",
               color: "var(--accent)",
-              border: "1px solid rgba(182,255,95,.25)",
+              border: "2px solid rgba(255, 61, 139,.25)",
             }}
           >
             {tag}
@@ -403,8 +403,8 @@ export function Textarea({ label, value, onChange, rows = 10, note }) {
         rows={rows}
         style={{
           background: "var(--card)",
-          border: "1px solid var(--border)",
-          borderRadius: 6,
+          border: "2px solid var(--border)",
+          borderRadius: 12,
           color: "var(--text)",
           fontFamily: "var(--mono)",
           fontSize: 12,
@@ -431,10 +431,11 @@ export function Btn({ children, onClick, disabled, variant = "primary", full, sm
     fontWeight: 600,
     letterSpacing: "0.02em",
     padding: small ? "7px 14px" : "10px 20px",
-    borderRadius: 6,
-    border: isPrim ? "none" : `1px solid ${isDanger ? "var(--err)" : "var(--border)"}`,
-    background: isPrim ? "var(--accent)" : "transparent",
-    color: isPrim ? "#0a0a0a" : isDanger ? "var(--err)" : "var(--muted)",
+    borderRadius: 12,
+    border: `2px solid ${isDanger ? "var(--err)" : "var(--ink)"}`,
+    background: isPrim ? "var(--accent)" : "var(--surf)",
+    color: isPrim ? "#ffffff" : isDanger ? "var(--err)" : "var(--text)",
+    boxShadow: "var(--shadow-sm)",
     cursor: disabled ? "not-allowed" : "pointer",
     opacity: disabled ? 0.4 : 1,
     transition: "all .15s",
@@ -449,7 +450,13 @@ export function Btn({ children, onClick, disabled, variant = "primary", full, sm
   const [hover, setHover] = useState(false);
   const style = {
     ...baseStyle,
-    filter: hover && !disabled && isPrim ? "brightness(1.1)" : "",
+    filter: hover && !disabled && isPrim ? "brightness(1.05)" : "",
+    transform: hover && !disabled ? "translate(-2px, -2px)" : "translate(0, 0)",
+    boxShadow: disabled
+      ? "none"
+      : hover
+        ? "var(--shadow)"
+        : "var(--shadow-sm)",
     color: hover && !disabled && !isPrim
       ? isDanger ? "var(--err)" : "var(--text)"
       : baseStyle.color,
